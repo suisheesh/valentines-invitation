@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For My Babiii 💙</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom, #dff0ff, #ffffff);
+  height: 100vh;
+  overflow: hidden;
+}
+
+.page {
+  display: none;
+  height: 100vh;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.page.active {
+  display: flex;
+}
+
+.gif {
+  width: 170px;
+  margin-bottom: 20px;
+  border-radius: 15px;
+}
+
+#bouquet {
+  width: 480px;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: 0.3s ease;
+}
+
+#bouquet:hover {
+  transform: scale(1.05);
+}
+
+button {
+  padding: 12px 26px;
+  font-size: 18px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+}
+
+#yesBtn { background: #6fa8ff; color: white; }
+#noBtn { background: #ff9aa2; position: relative; }
+
+.button-group {
+  display: flex;
+  gap: 20px;
+  margin-top: 15px;
+}
+
+#letter {
+  background: white;
+  padding: 35px;
+  border-radius: 18px;
+  max-width: 700px;
+  cursor: pointer;
+  margin-top: 20px;
+  display: none;
+  box-shadow: 0 10px 35px rgba(0,0,0,0.15);
+  animation: fadeIn 0.4s ease;
+  overflow-y: auto;
+  max-height: 75vh;
+  line-height: 1.6;
+  text-align: left;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+#countdown {
+  margin-top: 25px;
+  font-size: 22px;
+  font-weight: bold;
+  color: #2b6cb0;
+}
+
+small {
+  opacity: 0.6;
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div class="page active" id="page1">
+  <img class="gif" src="https://media0.giphy.com/media/bN6kiR2fB7Dlm/giphy.gif">
+  <h1>Hi Love Love Ko!💙</h1>
+  <button onclick="nextPage(2); document.getElementById('bgMusic').play();">Start</button>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page" id="page2">
+  <img class="gif" src="https://media2.giphy.com/media/YZOsKxJfmvzG0/giphy.gif">
+  <h1>Will you be my Valentine babi? 💙</h1>
+  <div class="button-group">
+    <button id="yesBtn" onclick="nextPage(3)">YES</button>
+    <button id="noBtn">NO</button>
+  </div>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page" id="page3">
+  <img class="gif" src="https://media.giphy.com/media/W8hVGGjOjV82Rh6Oyi/giphy.gif">
+  <h2>Pwede online date muna babi ko please 😔<br>tapos sabay tayo eat po babi hehe tapos usap usap po tayo mahal ko 💙</h2>
+  <div class="button-group">
+    <button onclick="nextPage(4)">Okay lang</button>
+    <button onclick="nextPage(4)">Ayos lang</button>
+  </div>
+</div>
+
+<!-- PAGE 4 -->
+<div class="page" id="page4">
+  <img class="gif" src="https://media.giphy.com/media/Zl7u48zLVFgLpRwq6f/giphy.gif">
+  <h2>YEHEEYY Dahil Dyan Flowers for You Mahh Beautiful Babiii and may want ako sabihin sayo 🌸💙</h2>
+  <img id="bouquet" src="bouquet.png" alt="Bouquet">
+
+  <div id="letter">
+    <h2>Para sa Pinakamamahal kong Babae sa Buong Universe 💙</h2>
+
+HELLOOOO MAHAAALLL KOOOOO... Happy Valentines Day Babiii, mag sosorry me agad mahal dahil wala me maibibigay na flowers po ngayong velentines po babi ko :(, tapos sa 13 ko pa po ibibigay po mahal hehehe pero babawi naman me babi ko sa susunod po promise po yun mahal ko, opooo... malay mo po sa susunod na araw or kaya buwan or kaya taon diba po...babi ko alam mo po may gusto po me sabihin po sayo babi ko po, pero sa ibang paraan po.<br><br>
+
+Babi ko, salamat, salamat sa mga araw na ako,y iyong tinatanggap<br>
+Dahil alam mo naman nung una palang ika'y aking pangarap<br>
+At  ang sarap sisipin na nakakausap na kita at wala na dapat itago pa<br>
+Kahit ilang beses ko to sayo sabihin sana di ka mag sasawa, "Mahal kita Andrea"<br><br>
+
+Dito to tula, pero ang ganda mo ay nakakatulala<br>
+Na minsan titig sayo at sa mata may papatak na luha<br>
+Dahil pano? Pano ako nagustuhan ng babae na katulad mo?<br>
+Deserve mo ba ang isang tulad ko? Ayos lang ba ikaw sakin?<br><br>
+
+Pero pinaramdam mo, at pinapatunayan mo <br>
+Na "Oo" deserve mo ko at tunay na tanggap mo<br>
+Kasi naman para talaga sakin, isa kang perfect na babae<br>
+Sa isang relasyon na maganda at puno ng atensyon<br><br>
+
+Pero Woooowww, isang Mae Andre Gayto ang binigay sakin<br>
+Ay di pala binigay tinadhana pala sakin<br>
+Masipag, Matalino, Mabait, Maganda, Cute at marami pang iba<br>
+Na di ko na kailangan bangitin pa dahil sobra mong ganda<br><br>
+
+And I'm so very thankful to God, na tayo ay nagkakilala<br>
+Nagka developan ng feelings, natatagal hanggang wedding<br>
+Oo naman, gusto ko yun kasal, Lalo na kapag sayo mahal<br>
+Dahil ayaw ko sayo humiwalay, Kahit na ako'y pasaway<br><br>
+
+Kaya mahal, para patuloy yung kasal, gagawin ko lahat<br>
+Para sumaya ka ng sagad, bigyan mo ko ng mga oras pa at panahon<br>
+Pangako tayo'y makakaahon, dito sa pag ibig nating puno ng alon<br>
+Alon ng problema, kasiyahan, kalungkutan, tapuhan, at pag-mamahalan<br><br>
+
+Dahil kahit kailan di ko hahayaan na tayo ay lumubog<br>
+Dahil ika'y nakahawak sakin, nakadikit sakin<br>
+At alam kong magiging maayos ang lahat kapag nandyan ka mahal<br>
+Komportable na po kasi ako sayo ih, mahal po talaga kita ng tunay<br><br>
+
+Na Kahit man akoy mamatay, ika'y parin aking iibiging taglay<br>
+At sa pang habang buhay na pangako, ang puso ko ay sayo isusuko<br>
+Harap ng Panginoon, di man noon o ngayon, dahil sa mga susunod na panahon<br>
+Ikaw at ako, magiging isa at magsasama walang hanggan.<br><br>
+
+Babiii mahal po kita Andrea 24/7 Kahit mag overtime pa ako, iyo lang ako mahal ko.
+
+    <div id="countdown"></div>
+    <small>(Click letter to close 💙)</small>
+  </div>
+</div>
+
+<audio id="bgMusic" src="bgmusic.mp3" loop></audio>
+<audio id="voice" src="voice.mp3"></audio>
+
+<script>
+let noClicks = 0;
+const noBtn = document.getElementById("noBtn");
+
+noBtn.onclick = () => {
+  noClicks++;
+  noBtn.style.left = Math.random() * 200 - 100 + "px";
+  noBtn.style.top = Math.random() * 100 - 50 + "px";
+  noBtn.style.transform = `scale(${1 - noClicks * 0.15})`;
+  if (noClicks >= 5) noBtn.style.display = "none";
+};
+
+function nextPage(n) {
+  document.querySelectorAll(".page").forEach(p => p.classList.remove("active"));
+  document.getElementById("page" + n).classList.add("active");
+}
+
+const bouquet = document.getElementById("bouquet");
+const letter = document.getElementById("letter");
+const voice = document.getElementById("voice");
+const bgMusic = document.getElementById("bgMusic");
+
+let isPlaying = false;
+
+bouquet.onclick = () => {
+  bouquet.style.display = "none";
+  letter.style.display = "block";
+
+  // Lower bgMusic volume when letter opens
+  bgMusic.volume = 0.2;
+
+  if (!isPlaying) {
+    voice.play();
+    isPlaying = true;
+  }
+};
+
+letter.onclick = () => {
+  letter.style.display = "none";
+  bouquet.style.display = "block";
+
+  // Optional: restore volume if voice is not playing
+  if (!isPlaying) {
+    bgMusic.volume = 1;
+  }
+};
+
+voice.onended = () => {
+  isPlaying = false;
+
+  // Restore bgMusic volume after voice ends
+  bgMusic.volume = 1;
+};
+
+function updateCountdown() {
+  const target = new Date("February 22, 2026 00:00:00").getTime();
+  const now = new Date().getTime();
+  const diff = target - now;
+
+  if (diff <= 0) {
+    document.getElementById("countdown").innerHTML = "It's Feb 22 💙";
+    return;
+  }
+
+  const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+  const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+  const minutes = Math.floor((diff / (1000 * 60)) % 60);
+  const seconds = Math.floor((diff / 1000) % 60);
+
+  document.getElementById("countdown").innerHTML =
+    "hmmmmmmm...... 💙<br>" +
+    days + "d " + hours + "h " + minutes + "m " + seconds + "s";
+}
+
+setInterval(updateCountdown, 1000);
+updateCountdown();
+</script>
+
+</body>
+</html>
